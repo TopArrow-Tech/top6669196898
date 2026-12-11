@@ -1,0 +1,30 @@
+# 数据库文件（正式数据在 TOPARROW_DATA_DIR，不入版本库）
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# 开发数据目录（TOPARROW_DATA_DIR 指向这里，运行期生成，不打包）
+data/
+logs/
+runtime/
+backups/
+
+# 打包产物
+dist/
+
+# AI 临时代码（说明文件除外）
+_aiact/*
+!_aiact/目录说明Readme.txt
+
+# 依赖
+node_modules/
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+

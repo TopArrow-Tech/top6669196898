@@ -1,0 +1,106 @@
+/* 暖色手作主题：米白纸面 + 卡其分割线 + 橙红主色 + 大圆角 */
+
+:root {
+  --bg: #fbf6ec;
+  --bg-deep: #f3e9d7;
+  --card: #ffffff;
+  --card-soft: #fffdf8;
+  --line: #e7dac4;
+  --line-strong: #d6c3a2;
+  --ink: #3b2f2a;
+  --ink-soft: #7a6a5e;
+  --ink-mute: #a29384;
+  --brand: #f2683c;
+  --brand-dark: #d4502a;
+  --brand-soft: #fde8df;
+  --accent: #7a8b5a;
+  --accent-dark: #5f6f44;
+  --accent-soft: #eef1e3;
+  --ok: #4f7c4a;
+  --warn: #b7791f;
+  --err: #c0392b;
+  --err-soft: #fdecea;
+
+  --radius-xl: 22px;
+  --radius-lg: 18px;
+  --radius: 12px;
+  --radius-sm: 8px;
+
+  --shadow-sm: 0 1px 0 rgba(93, 74, 56, 0.05), 0 4px 10px -8px rgba(93, 74, 56, 0.4);
+  --shadow: 0 1px 0 rgba(93, 74, 56, 0.06), 0 10px 24px -18px rgba(93, 74, 56, 0.55);
+  --shadow-lift: 0 2px 0 rgba(93, 74, 56, 0.07), 0 16px 32px -20px rgba(93, 74, 56, 0.65);
+
+  --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", system-ui,
+    -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --mono: "SFMono-Regular", "Cascadia Mono", "Consolas", "Liberation Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image: radial-gradient(circle at 12% -10%, #fff6e4 0%, rgba(255, 246, 228, 0) 55%),
+    radial-gradient(circle at 92% 0%, #f7ecda 0%, rgba(247, 236, 218, 0) 45%);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 极轻纸纹，纯 CSS，不引图片 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(178, 152, 116, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(178, 152, 116, 0.09) 1px, transparent 1px);
+  background-size: 26px 26px, 26px 26px;
+  background-position: 0 0, 13px 13px;
+  opacity: 0.55;
+}
+
+::selection {
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+}
+
+a {
+  color: var(--brand-dark);
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* 透明区域的棋盘格底 */
+.checker {
+  background-color: #fff;
+  background-image: linear-gradient(45deg, #efe7d8 25%, transparent 25%),
+    linear-gradient(-45deg, #efe7d8 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #efe7d8 75%),
+    linear-gradient(-45deg, transparent 75%, #efe7d8 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+}

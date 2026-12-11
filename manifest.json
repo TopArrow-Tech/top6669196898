@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "top6669196898",
+  "name": "图片格式转换工具",
+  "name_en": "Image Converter-PLUS",
+  "description": "批量把图片转成 PNG、JPG、WebP、BMP、GIF、ICO、TIFF，可调质量、缩放尺寸并限制文件体积，全部在本机完成。",
+  "min_platform_version": null,
+  "runtime": {
+    "type": "node",
+    "min_version": "24",
+    "extensions": []
+  },
+  "database": {
+    "type": "sqlite"
+  },
+  "entry": {
+    "public_dir": "",
+    "main": "server/main.js",
+    "router": null,
+    "health": "/__health",
+    "index": null
+  },
+  "scripts": {
+    "install": null,
+    "migrate": null,
+    "uninstall": null
+  },
+  "data": {
+    "dirs": [],
+    "schema_version": null
+  },
+  "startup": {
+    "auto_start": false
+  },
+  "ui": {
+    "icon": null,
+    "open_mode": "app_window",
+    "window": null
+  },
+  "author": null,
+  "license": null,
+  "homepage": null
+}
